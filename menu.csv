@@ -1,0 +1,127 @@
+﻿category,category_en,category_image,group,group_en,name,name_en,price,description,image,available
+البرنش,BRUNCH,images/cat-0.jpg,,,البرنش الفرنسي,French Brunch,80,كريب مالح، أومليت بطريقة الساندويتش، شاركوتري، جبن وصلصة مالحة. حلو: قهوة، كريب نوتيلا، فرنش توست بالكراميل والموز، سلطة فواكه و3 رامكين.,,نعم
+البرنش,BRUNCH,,,,البرنش الإنجليزي,English Brunch,90,بيبروني، نقانق مقلية، بان كيك، بيض مقلي، فاصوليا حمراء وصلصة مالحة. حلو: قهوة، تشيزكيك، بابل بان كيك وصلصة حلوة.,,نعم
+البرنش,BRUNCH,,,,البرنش الإيطالي,Italian Brunch,80,بروسكيتا مالحة بجبن البيستو، جرجير، طماطم كرزية وتركي مدخن مع أرانشيني. حلو: قهوة، تيراميسو أو بانا كوتا، بروسكيتا حلوة و3 رامكين.,,نعم
+البرنش,BRUNCH,,,,البرنش الليبي,Libyan Brunch,85,بيض مقلي، شكشوكة، جبن وزعتر وزيتون. حلو: قهوة، رامكين بسيسة، شامية، رطب، كافيار باذنجان، طحينة، سلطة فواكه وشاي أحمر.,,نعم
+المشروبات,DRINKS,images/cat-1.svg,,,صودا,Soda,8,,images/item-1-0.svg,نعم
+المشروبات,DRINKS,,,,ماء غازي,Sparkling Water,10,,images/item-1-1.svg,نعم
+المشروبات,DRINKS,,,,ماء غازي منكه,Flavored Sparkling Water,12,,images/item-1-2.svg,نعم
+المشروبات,DRINKS,,,,غرين,Green,10,,images/item-1-3.svg,نعم
+المشروبات,DRINKS,,,,ريد بول,Red Bull,18,,images/item-1-4.svg,نعم
+المشروبات,DRINKS,,,,شارك,Shark,18,,images/item-1-5.svg,نعم
+المشروبات,DRINKS,,,,ماء سيرما,Sirma Water,5,,images/item-1-6.svg,نعم
+البروسكيتا,BRUSCHETTA,images/cat-2.jpg,,,إيطالي,Italian,35,جبنة كريمية، طماطم شيري، بوراتا، بيستو بالفستق، جرجير وصلصة بلسميك.,,نعم
+البروسكيتا,BRUSCHETTA,,,,سلمون,Salmon,45,جبنة كريمية، أفوكادو، شرائح سلمون، جرجير، طماطم مجففة ومكسرات.,,نعم
+البروسكيتا,BRUSCHETTA,,,,عجل وبيض,Beef & Egg,45,جبنة كريمية، بيض مخفوق، شرائح عجل، جرجير، طماطم شيري وفطر.,,نعم
+البروسكيتا,BRUSCHETTA,,,,إكسترا جبنة,Extra Cheese,40,جبنة كريمية، عسل، تين، مكسرات، بيستو بالفستق وجبنة زرقاء.,,نعم
+القهوة,COFFEE,images/cat-3.jpg,القهوة الساخنة,HOT COFFEE,إسبريسو,Espresso,8,,,نعم
+القهوة,COFFEE,,القهوة الساخنة,HOT COFFEE,قهوة أمريكية,Americano,8,,,نعم
+القهوة,COFFEE,,القهوة الساخنة,HOT COFFEE,كابتشينو,Cappuccino,10,,,نعم
+القهوة,COFFEE,,القهوة الساخنة,HOT COFFEE,قهوة عربية,Arabic Coffee,15,,,نعم
+القهوة,COFFEE,,القهوة الساخنة,HOT COFFEE,V60,V60,20,,,نعم
+القهوة,COFFEE,,القهوة الباردة,COLD COFFEE,آيسد أمريكانو,Iced Americano,15,,,نعم
+القهوة,COFFEE,,القهوة الباردة,COLD COFFEE,آيسد سبانش,Iced Spanish,18,,,نعم
+القهوة,COFFEE,,القهوة الباردة,COLD COFFEE,آيسد فستق,Iced Pistachio,25,,,نعم
+القهوة,COFFEE,,القهوة الباردة,COLD COFFEE,آيسد موكا,Iced Mocha,18,,,نعم
+القهوة,COFFEE,,القهوة الخاصة,SPECIAL COFFEE,ماكياتو,Macchiato,15,,,نعم
+القهوة,COFFEE,,القهوة الخاصة,SPECIAL COFFEE,لاتيه,Latte,15,,,نعم
+القهوة,COFFEE,,القهوة الخاصة,SPECIAL COFFEE,موكا,Mocha,18,,,نعم
+القهوة,COFFEE,,القهوة الخاصة,SPECIAL COFFEE,هوت سبانش,Hot Spanish,18,,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,images/cat-4.jpg,الشوكولاتة الساخنة,HOT CHOCOLATE,هوت نوتيلا,Hot Nutella,18,صلصة نوتيلا مع شوكولاتة نوتيلا.,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,الشوكولاتة الساخنة,HOT CHOCOLATE,هوت سمورز,Hot S’mores,20,مارشميلو مغموس في صلصة الشوكولاتة الساخنة.,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,الشوكولاتة الساخنة,HOT CHOCOLATE,هوت دبي,Hot Dubai,23,شوكولاتة ساخنة ممزوجة مع صلصة الفستق والكنافة المقلية.,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,الشوكولاتة الساخنة,HOT CHOCOLATE,هوت سيمبل,Hot Simple,15,شوكولاتة ساخنة بطريقة بسيطة.,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,شاي ساخن,HOT TEA,شاي بالنعناع,Tea with Mint,10,,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,شاي ساخن,HOT TEA,شاي اللوز,Almond Tea,15,,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,شاي ساخن,HOT TEA,شاي الصنوبر,Pine Nut Tea,25,,,نعم
+المشروبات الساخنة والشاي,HOT DRINKS & TEA,,شاي ساخن,HOT TEA,شاي خاص لشخصين,Special Tea for Two,40,,,نعم
+المشروبات الباردة,COLD DRINKS,images/cat-5.jpg,قهوة مثلجة,FROZEN COFFEE,فانيليا,Vanilla,18,,,نعم
+المشروبات الباردة,COLD DRINKS,,قهوة مثلجة,FROZEN COFFEE,كراميل,Caramel,18,,,نعم
+المشروبات الباردة,COLD DRINKS,,قهوة مثلجة,FROZEN COFFEE,بندق,Hazelnut,20,,,نعم
+المشروبات الباردة,COLD DRINKS,,قهوة مثلجة,FROZEN COFFEE,نوتيلا,Nutella,35,,,نعم
+المشروبات الباردة,COLD DRINKS,,ميلك شيك,MILKSHAKES,ميلك شيك كلاسيك,Classic Shake,20,بندق، شوكولاتة، فانيليا، كراميل وموكا.,,نعم
+المشروبات الباردة,COLD DRINKS,,ميلك شيك,MILKSHAKES,ميلك شيك أوريو,Oreo Shake,22,أوريو مطحون ممزوج مع آيس كريم وحليب طازج.,,نعم
+المشروبات الباردة,COLD DRINKS,,ميلك شيك,MILKSHAKES,ميلك شيك فيريرو,Ferrero Shake,25,صلصة فيريرو ممزوجة مع ثلج مطحون وآيس كريم وحليب.,,نعم
+المشروبات الباردة,COLD DRINKS,,ميلك شيك,MILKSHAKES,ميلك شيك دبي,Dubai’s Shake,25,كنافة مقلية، صلصة الفستق وآيس كريم ممزوجة مع الحليب.,,نعم
+المشروبات الباردة,COLD DRINKS,,شاي مثلج,ICED TEA,شاي خوخ مثلج,Iced Peach,25,,,نعم
+المشروبات الباردة,COLD DRINKS,,شاي مثلج,ICED TEA,شاي مانجو مثلج,Iced Mango,25,,,نعم
+المشروبات الباردة,COLD DRINKS,,شاي مثلج,ICED TEA,شاي ليمون مثلج,Iced Lemon,18,,,نعم
+آيس كريم,ICE CREAM,images/cat-6.jpg,,,سافانا,Savanna,35,سكوبان آيس كريم مع صوص الشوكولاتة وغزل البنات.,images/item-6-0.jpg,نعم
+آيس كريم,ICE CREAM,,,,سورية,Syria Sorbet,25,آيس كريم بنكهة الليمون مع النعناع وصوص الليمون.,images/item-6-1.jpg,نعم
+آيس كريم,ICE CREAM,,,,بانانا سبليت,Banana Split,40,موز مع كراميل، 3 سكوبات آيس كريم وفواكه مشكلة.,images/item-6-2.jpg,نعم
+آيس كريم,ICE CREAM,,,,إكسترا آيس,Extra Ice,15,اختر نكهة آيس كريم لإضافتها لمشروبك أو لكوب الآيس كريم.,images/item-6-3.jpg,نعم
+سموثي,SMOOTHIES,images/cat-7.jpg,,,اختيار بسيط,Simple Choice,35,فواكه حمراء، مانجو، فاكهة باشن فروت أو توت أزرق.,images/item-7-0.jpg,نعم
+سموثي,SMOOTHIES,,,,بينا كولادا,Piña Colada,25,صوص بينا كولادا، شراب الأناناس، سكوب آيس كريم وثلج مجروش.,images/item-7-1.jpg,نعم
+سموثي,SMOOTHIES,,,,توت العليق والفستق,Raspberry and Pistachio,40,توت العليق مع صوص الفستق، فستق مطحون وسكوب آيس كريم.,images/item-7-2.jpg,نعم
+سموثي,SMOOTHIES,,,,ليمون كاسترد,Lemon Custard,15,سكوب آيس كريم بنكهة الليمون، صوص الليمون، كريمة الكاسترد وعصير الخوخ.,images/item-7-3.jpg,نعم
+موهيتو,MOJITO,images/cat-8.jpg,موهيتو كلاسيك,MOJITO CLASSIC,كلاسيك,Classic,15,ليمون، نعناع طازج، سكر ني وصودا.,images/item-8-0.jpg,نعم
+موهيتو,MOJITO,,موهيتو كلاسيك,MOJITO CLASSIC,ريد موهيتو,Red Mojito,18,توت أحمر، نعناع طازج، ليمون وصودا.,images/item-8-1.jpg,نعم
+موهيتو,MOJITO,,موهيتو كلاسيك,MOJITO CLASSIC,باسيل موهيتو,Basil Mojito,18,ريحان طازج، ليمون، سكر ني وصودا.,images/item-8-2.jpg,نعم
+موهيتو,MOJITO,,موهيتو كلاسيك,MOJITO CLASSIC,جنجر موهيتو,Ginger Mojito,20,زنجبيل طازج، ليمون، نعناع وصودا.,images/item-8-3.jpg,نعم
+موهيتو,MOJITO,,موهيتو سبيشال,MOJITO SPECIAL,ريد موهيتو سبيشال,Red Mojito Special,20,توت مشكل، نعناع طازج، ليمون وصودا.,images/item-8-4.jpg,نعم
+موهيتو,MOJITO,,موهيتو سبيشال,MOJITO SPECIAL,تروبيكال موهيتو,Tropical Mojito,20,أناناس، باشن فروت، نعناع، ليمون وصودا.,images/item-8-5.jpg,نعم
+موهيتو,MOJITO,,موهيتو سبيشال,MOJITO SPECIAL,بينكي موهيتو,Pinky Mojito,20,جريب فروت وردي، نعناع، ليمون وصودا.,images/item-8-6.jpg,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,images/cat-9.jpg,بان كيك,BUBBLE PANCAKE,بان كيك نوتيلا موز,Nutella Banana,42,بان كيك مغطى بصوص النوتيلا، موز مقطع وآيس كريم.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,بان كيك,BUBBLE PANCAKE,بان كيك تشيزكيك,Cheesecake,40,بان كيك مغطى بكريمة التشيزكيك وصوص التوت الأزرق.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,بان كيك,BUBBLE PANCAKE,ليمون كيرد,Lemon Curd,40,صوص الليمون كيرد مع مارشميلو وحلوى القطن.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,بان كيك,BUBBLE PANCAKE,اختر واحد,Choose One,35,نوتيلا أو لوتس أو شوكولاتة بيضاء.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,تشيزكيك,CHEESECAKE,مانجو وجوز الهند,Mango & Coconut,33,تشيزكيك بصوص المانجو وكريمة جوز الهند.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,تشيزكيك,CHEESECAKE,توت أزرق وفواكه حمراء,Blueberry & Red Berries,30,تشيزكيك مع صوص التوت الأزرق والفواكه الحمراء.,,نعم
+بان كيك وتشيزكيك,PANCAKE & CHEESECAKE,,تشيزكيك,CHEESECAKE,توت العليق والفستق,Raspberry & Pistachio,35,تشيزكيك مع صوص توت العليق والفستق المطحون.,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,images/cat-10.jpg,كريب سوشي حلو,SWEET SUSHI CRÊPE,كريب سوشي حلو,Sweet Sushi Crêpe,35,نوتيلا أو لوتس، أو نوتيلا مع فواكه مجففة، أو موز مع صوص النوتيلا، أو فيريرو.,images/item-10-0.jpg,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,كريب سوشي حلو,SWEET SUSHI CRÊPE,كريب تيراميسو,Tiramisu Crêpe,40,كريمة تيراميسو مخفوقة ممزوجة بجرعة قهوة وصوص التيراميسو.,images/item-10-1.jpg,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,كريب سوشي حلو,SWEET SUSHI CRÊPE,فستق دبي,Dubai Pistachio,45,صوص الفستق مع فستق مطحون وكنافة مقلية وآيس كريم.,images/item-10-2.jpg,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,كريب سوشي حلو,SWEET SUSHI CRÊPE,كريب بينكي,Pinky Crêpe,40,توت العليق، صوص شوكولاتة بيضاء وفستق مطحون.,images/item-10-3.jpg,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,تيراميسو,TIRAMISU,كلاسيك,Classic,25,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,تيراميسو,TIRAMISU,ليمونسيلو,Limoncello,30,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,تيراميسو,TIRAMISU,نوتيلا,Nutella,32,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,تيراميسو,TIRAMISU,فستق,Pistachio,35,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,صوص الفستق,Pistachio Sauce,40,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,كراميل مملح,Salted Caramel,30,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,نوتيلا وموز,Nutella & Banana,40,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,تيراميسو,Tiramisu,35,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,كريمة مانجو وجوز الهند,Mango & Coconut Cream,42,,,نعم
+حلويات فاخرة,PREMIUM DESSERTS,,فرنش توست,FRENCH TOAST,تشيزكيك التوت الأزرق,Blueberry Cheesecake,40,,,نعم
+المقبلات والسلطات,STARTERS & SALADS,images/cat-11.jpg,المقبلات,STARTERS,فوكاتشيا,Focaccia,15,فوكاتشيا منزلية الصنع مع الجرجير والطماطم الكرزية وصلصة البلسميك.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,المقبلات,STARTERS,أرانشيني محشو بالجبن,Arancini Stuffed with Cheese,35,كرات أرز مقلية ومحشوة بالجبن، مقرمشة من الخارج وطرية من الداخل.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,المقبلات,STARTERS,غراتان المرتديلا,Mortadella Gratin,30,رول دجاج بالمرتديلا محشو بجبنة الريكوتا ومغطى بالجبن الذائب.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,المقبلات,STARTERS,جمبري مقلي,Fried Shrimp,40,قطع جمبري مقلية ومقرمشة تقدم مع صلصة منزلية.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,السلطات,SALADS,سلطة سيزر,Caesar Salad,40,خس، بارميزان، دجاج مشوي، طماطم كرزية، خبز محمص وصلصة سيزر.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,السلطات,SALADS,سلطة بوراتا,Burrata Salad,58,بوراتا، جرجير، صنوبر، شرائح لحوم، خوخ مشوي وصلصة بلسميك.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,السلطات,SALADS,سلطة سلمون,Salmon Salad,58,خس، سلمون، أفوكادو، ذرة حلوة، طماطم كرزية وصلصة مانجو حارة.,,نعم
+المقبلات والسلطات,STARTERS & SALADS,,السلطات,SALADS,السلطة الإيطالية,Italian Salad,42,خس آيسبرغ، تفاح مقطع، فلفل مشوي، جبنة غورغونزولا وصلصة بيستو بالفستق.,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,images/cat-12.jpg,المعكرونة الطازجة,FRESH PASTA,لازانيا ألفريدو,Lasagna Alfredo,50,,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,,المعكرونة الطازجة,FRESH PASTA,لازانيا بولونيز,Lasagna Bolognese,59,,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,,المعكرونة الطازجة,FRESH PASTA,رافيولي بالفطر,Mushroom Ravioli,70,,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,,المعكرونة الطازجة,FRESH PASTA,رافيولي بالريكوتا,Ricotta Ravioli,73,,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,,باييلا,PAELLA,باييلا لحم,Land Paella,85,,,نعم
+المعكرونة الطازجة والباييلا,FRESH PASTA & PAELLA,,باييلا,PAELLA,باييلا المأكولات البحرية,Seafood Paella,85,,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,images/cat-13.jpg,الريزوتو,RISOTTO,ريزوتو لحم البقر بالترفِل,Beef Risotto,70,ريزوتو بصلصة الترفل والفطر مع شرائح لحم البقر الطرية.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,الريزوتو,RISOTTO,ريزوتو سلمون,Salmon Risotto,70,ريزوتو بصلصة وردية كريمية مع جمبري مشوي وجبنة بارميزان.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,الريزوتو,RISOTTO,ريزوتو ألفريدو,Alfredo Risotto,65,ريزوتو بصلصة ألفريدو البيضاء مع الفطر والدجاج المشوي.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,المعكرونة,PASTA,معكرونة لحم البقر بالترفِل,Beef Truffle Pasta,72,معكرونة بصلصة الترفل والفطر الغنية مع شرائح لحم البقر.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,المعكرونة,PASTA,معكرونة ثمار البحر,Seafood Pasta,80,معكرونة ثمار البحر المشكلة في صلصة منزلية بالطماطم والثوم.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,المعكرونة,PASTA,معكرونة ألفريدو,Alfredo Pasta,62,معكرونة بصلصة ألفريدو الكريمية مع شرائح الدجاج.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,المعكرونة,PASTA,معكرونة بوراتا بيستو,Burrata Pesto Pasta,65,معكرونة بصلصة البيستو الكريمية مع جبنة البوراتا الطازجة.,,نعم
+المعكرونة والريزوتو,PASTA & RISOTTO,,المعكرونة,PASTA,معكرونة بالجمبري,Shrimp Pasta,65,صلصة وردية ممزوجة مع الجمبري المشوي.,,نعم
+الأطباق الرئيسية,MAIN COURSES,images/cat-14.jpg,أطباق البحر,SEAFOOD,سمك مشوي,Grilled Fish,68,سمكة كاملة مشوية على الفحم وتقدم مع التزيين.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق البحر,SEAFOOD,سلمون ألفريدو,Salmon Alfredo,55,فيليه سلمون مطبوخ في صلصة بيضاء مع جبنة بارميزان وطماطم كرزية.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق البحر,SEAFOOD,تشوبيينو,Cioppino,55,مزيج مأكولات بحرية مطبوخ ببطء في صلصة بحرية مع فيليه السمك.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق البحر,SEAFOOD,روبيان ألا توسكانا,Shrimp alla Toscana,55,روبيان مطبوخ في صلصة توسكانية مع طماطم مجففة.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق الدجاج,CHICKEN,بيكاتا,Piccata,60,دجاج مقلي مغطى بصلصة نابوليتانا الحمراء والجبنة الذائبة.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق الدجاج,CHICKEN,دجاج كريمي,Creamy Chicken,65,صدر دجاج مطبوخ مع صلصة كريمة بيضاء وفطر الكمأة السوداء.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق الدجاج,CHICKEN,دجاج مشوي,Grilled Chicken,55,فخذ دجاج مشوي على الفحم ومتبل بالأعشاب الإيطالية.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق الدجاج,CHICKEN,كوردون بلو,Cordon Bleu,60,دجاج محشو بالمرتديلا والجبنة الذائبة ومقلي.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق اللحم,MEAT,سيخ لحم بقري,Beef Skewer,85,سيخ لحم بقري مشوي على الفحم يقدم مع التزيين والصلصة.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق اللحم,MEAT,سيرف آند تيرف,Surf and Turf,90,فيليه لحم مشوي مع جمبري مشوي وصلصة بارميزان.,,نعم
+الأطباق الرئيسية,MAIN COURSES,,أطباق اللحم,MEAT,موزة خروف,Lamb Shank,110,موزة مطبوخة ببطء في صلصة اللحم مع الخضار والكاجو.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,images/cat-15.jpg,البيتزا,PIZZA,لا بارما,La Parma,42,صلصة حمراء، دجاج، موزاريلا، ريحان وبارميزان.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بيتزا المأكولات البحرية,Seafood Pizza,60,صلصة حمراء، مزيج من المأكولات البحرية، موزاريلا وريحان.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,باريلا ريكوتا,Barilla Ricotta,45,صلصة بيضاء، فطر، دجاج مقطع وجبنة ريكوتا.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بوراتا بيستو,Burrata Pesto,52,صلصة بيضاء، بيستو الفستق، بوراتا، طماطم كرزية وجرجير.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بيتزا بيبروني,Pepperoni Pizza,39,صلصة حمراء، بيبروني، موزاريلا، فلفل أحمر وأوريغانو.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بيتزا تونة,Tuna Pizza,39,صلصة حمراء، موزاريلا، تونة، زيتون، ريحان وفلفل أحمر.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بيتزا سلمون,Salmon Pizza,55,صلصة بيضاء، سلمون مدخن، غورغونزولا، موزاريلا وطماطم مجففة.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,البيتزا,PIZZA,بيتزا فطر,Mushroom Pizza,38,صلصة بيضاء، فطر، موزاريلا وأوريغانو.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,بانوزو,PANUZZO,بانوزو دجاج,Chicken Panuzzo,30,دجاج مشوي، صلصات، موزاريلا وجرجير.,,نعم
+البيتزا والبانوزو,PIZZA & PANUZZO,,بانوزو,PANUZZO,بانوزو مكسيكي,Mexican Panuzzo,35,دجاج مشوي، صلصة حارة، صلصات، بيبروني، موزاريلا وجرجير.,,نعم
